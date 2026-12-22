@@ -1,0 +1,77 @@
+{
+ "measured": "2026-12-22 18:44 UTC",
+ "blocks": 100,
+ "seed": 2026,
+ "rows": [
+  {
+   "chain": "Optimism",
+   "blocks": 96,
+   "missed": 4,
+   "payments": 11,
+   "median_payment": 16.331235,
+   "median_fee": 9.56775451900032e-06,
+   "p95_fee": 0.0004642728809246784,
+   "median_pct": 4.425210911311722e-05
+  },
+  {
+   "chain": "Base",
+   "blocks": 100,
+   "missed": 0,
+   "payments": 39,
+   "median_payment": 39.0,
+   "median_fee": 0.000494709422191361,
+   "p95_fee": 0.0069618034993975935,
+   "median_pct": 0.0014665259402786436
+  },
+  {
+   "chain": "Polygon",
+   "blocks": 100,
+   "missed": 0,
+   "payments": 287,
+   "median_payment": 35.806839,
+   "median_fee": 0.001012766887,
+   "p95_fee": 0.0019874646863,
+   "median_pct": 0.0036099465438343523
+  },
+  {
+   "chain": "BNB Chain",
+   "blocks": 100,
+   "missed": 0,
+   "payments": 619,
+   "median_payment": 53.776447067,
+   "median_fee": 0.001314587394,
+   "p95_fee": 0.0305264466,
+   "median_pct": 0.002290535403913698
+  },
+  {
+   "chain": "Arbitrum",
+   "blocks": 100,
+   "missed": 0,
+   "payments": 25,
+   "median_payment": 69.81,
+   "median_fee": 0.0020093248834658997,
+   "p95_fee": 0.0031026506625210603,
+   "median_pct": 0.0034610888729920686
+  },
+  {
+   "chain": "Avalanche",
+   "blocks": 100,
+   "missed": 0,
+   "payments": 10,
+   "median_payment": 299.9095,
+   "median_fee": 0.00323988747766079,
+   "p95_fee": 0.028093149999999997,
+   "median_pct": 0.0012996291274875562
+  },
+  {
+   "chain": "Ethereum",
+   "blocks": 100,
+   "missed": 0,
+   "payments": 4645,
+   "median_payment": 102.1,
+   "median_fee": 0.031031033166796573,
+   "p95_fee": 0.18586616881999998,
+   "median_pct": 0.03304583791741045
+  }
+ ]
+}
